@@ -1,7 +1,6 @@
 # Cache Eviction Policy Simulator
 
-**Student:** [Your Name] | **UFID:** [Your UFID]  
-**Partner:** [Partner Name] | **UFID:** [Partner UFID]
+**Student:** Yumandy Espinosa | **UFID:** 12856052  
 
 ---
 
